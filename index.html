@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio - Lab 3</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="logo">MyPortfolio</div>
+      <nav class="nav">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="hero-section">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <p class="hero-greeting">Hi, I am</p>
+        <h1 class="hero-name">Prakriti</h1>
+        <h2 class="hero-role">
+          <span class="role-static">I am a</span>
+          <span class="role-animated">Full Stack Developer</span>
+        </h2>
+        <p class="hero-desc">
+          Passionate about building responsive web applications and clean user interfaces.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn primary-btn">View Projects</a>
+          <a href="#contact" class="btn secondary-btn">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <img src="images/profile.jpg" alt="Profile" class="hero-image" />
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-subtitle">
+        I am student in K.R.Mangalam University
+      </p>
+      <div class="about-content">
+        <p>
+          I am a web development student learning HTML, CSS, and JavaScript. I enjoy creating
+          responsive and user-friendly interfaces and continuously improving my design skills.
+        </p>
+        <p>
+          This portfolio is part of my Web Dev I Lab Assignment 3 where I practice Flexbox, Grid,
+          media queries, and CSS animations.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills (Grid) -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <p class="section-subtitle">
+        Technologies and tools that I work with.
+      </p>
+      <div class="grid skills-grid">
+        <div class="card skill-card">
+          <h3>HTML</h3>
+          <p>Semantic, accessible markup for modern web pages.</p>
+        </div>
+        <div class="card skill-card">
+          <h3>CSS</h3>
+          <p>Responsive layouts using Flexbox, Grid, and animations.</p>
+        </div>
+        <div class="card skill-card">
+          <h3>JavaScript</h3>
+          <p>Interactive features and dynamic behavior.</p>
+        </div>
+        <div class="card skill-card">
+          <h3>Git & GitHub</h3>
+          <p>Version control and collaborative development.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects (Grid) -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-subtitle">
+        Sample projects that showcase my learning journey.
+      </p>
+      <div class="grid projects-grid">
+        <article class="card project-card">
+          <h3>Portfolio Website</h3>
+          <p>One-page responsive portfolio using Flexbox, Grid, and animations.</p>
+          <a href="#" class="project-link">View Code</a>
+        </article>
+        <article class="card project-card">
+          <h3>Landing Page</h3>
+          <p>Modern landing page with hero section and call-to-action buttons.</p>
+          <a href="#" class="project-link">View Code</a>
+        </article>
+        <article class="card project-card">
+          <h3>Form UI</h3>
+          <p>Styled contact form with validation and responsive layout.</p>
+          <a href="#" class="project-link">View Code</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-subtitle">
+        Feel free to reach out for collaboration or queries.
+      </p>
+      <form class="contact-form">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input id="name" type="text" placeholder="Your Name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="your@email.com" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Your message..." required></textarea>
+        </div>
+        <button type="submit" class="btn primary-btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© 2025 Prakriti. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="https://github.com/prakriti-tech" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/prakriti-trivedi-76b479349/" target="_blank">LinkedIn</a>
+      </div>
+    </div>e
+  </footer>
+
+  <script>
+    // Simple mobile nav toggle (no marks required but nice UX)
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('nav-open');
+    });
+  </script>
+</body>
+</html>
